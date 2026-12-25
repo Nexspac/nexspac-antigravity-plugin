@@ -8,6 +8,7 @@
     "url": "https://www.nexspac.com"
   },
   "homepage": "https://app.nexspac.com/docs/mcp",
+  "repository": "https://github.com/Nexspac/nexspac-antigravity-plugin",
   "license": "MIT",
   "logo": "assets/icon.png",
   "keywords": ["nexspac", "khata", "accounting", "business", "mcp"],
