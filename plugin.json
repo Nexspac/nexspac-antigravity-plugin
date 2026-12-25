@@ -1,0 +1,16 @@
+{
+  "name": "nexspac",
+  "version": "1.0.0",
+  "description": "Connect your Nexspac business apps to Antigravity. Access subscribed tools, review insights, and run approved actions securely with one OAuth connection.",
+  "author": {
+    "name": "HackHunt CyberSecure LLP",
+    "email": "nexspac@hackhunt.in",
+    "url": "https://www.nexspac.com"
+  },
+  "homepage": "https://app.nexspac.com/docs/mcp",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "keywords": ["nexspac", "khata", "accounting", "business", "mcp"],
+  "mcpConfig": "mcp_config.json",
+  "skills": "skills"
+}
